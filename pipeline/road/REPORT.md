@@ -48,7 +48,7 @@ The [full pair × distance × segment table](report/patch-shifts.csv) includes b
 
 ### Failure evidence and calibration
 
-The [pair diagnostics](report/pair-diagnostics.csv) give median signed shifts in the observation heading frame, NCC and the larger endpoint’s ground displacement per native pixel. A broad aperture, foreshortened paint, raised curbs/vehicles and crown or ramps within one tangent footprint can look like a mount error. The following distributions use an independent diagnostic subsample and the deployed geometry (including unsegmented texture), so are not denominators of the table above.
+The [pair diagnostics](report/pair-diagnostics.csv) give median signed shifts in the observation heading frame, NCC and the larger endpoint’s ground displacement per native pixel. A broad aperture, foreshortened paint, raised curbs/vehicles and crown or ramps within one tangent footprint can look like a mount error. The following distributions use an independent diagnostic subsample and the deployed geometry (including unsegmented texture), so they are not denominators of the table above.
 
 |Diagnostic|Park|Turn|Straight|
 |---|---:|---:|---:|
