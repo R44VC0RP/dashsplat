@@ -18,7 +18,7 @@ it was built from is the author's own, recorded by his own car.
 ## Status
 
 Work in progress, one day old. It has run on exactly one recording: a 6-minute, 3.3 km drive at dawn under
-overcast sky (361.44 s, of which 249.53 s moving). Every number below comes from a report in this repository,
+an overcast sky (361.44 s, of which 249.53 s moving). Every number below comes from a report in this repository,
 linked beside it. Those reports were written as the work happened, so they use the working name "Reality Splat",
 refer to the author's machines ("the Studio" is his Mac Studio with an M5 Ultra, "basebook" his working Mac), and some
 link to large videos and private folders (`out/`, `scratch/`) that are not included. [TIMELINE.md](TIMELINE.md)
